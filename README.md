@@ -10,7 +10,7 @@ Atualmente, busco minha primeira oportunidade na área de tecnologia, aplicando 
 
 ### 🏆 Certificações
 
-[![Microsoft Certified: GitHub Foundations](https://img.shields.io/badge/Microsoft_Certified-GitHub_Foundations-0078D4?style=for-the-badge&logo=github&logoColor=white)]((https://learn.microsoft.com/en-us/users/lucassouzadecastro-6770/credentials/3d1a62ae25e5b5c))
+[![Microsoft Certified: GitHub Foundations](https://img.shields.io/badge/Microsoft_Certified-GitHub_Foundations-0078D4?style=for-the-badge&logo=github&logoColor=white)](([https://learn.microsoft.com/en-us/users/lucassouzadecastro-6770/credentials/3d1a62ae25e5b5c]))
 
 
 
