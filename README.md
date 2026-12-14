@@ -40,4 +40,4 @@ Atualmente, busco minha primeira oportunidade na área de tecnologia, aplicando 
 
 ### 📫 Vamos nos conectar?
 
-* [Acesse meu LinkedIn]([(https://www.linkedin.com/in/lucassouzadecastro/)])
+* [Acesse meu LinkedIn]((https://www.linkedin.com/in/lucassouzadecastro/))
